@@ -1,0 +1,20 @@
+{
+  "name": "assemblyline_v4_service",
+  "package": "assemblyline-v4-service",
+  "version": "1.0.0",
+  "title": "مكتبة assemblyline_v4_service للغة APL",
+  "description": "مكتبة assemblyline_v4_service للغة APL. كلمات عربية للغة APL تلف حزمة assemblyline_v4_service.",
+  "entry": "assemblyline_v4_service_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "assemblyline-v4-service"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "assemblyline_v4_service"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-assemblyline_v4_service"
+}
